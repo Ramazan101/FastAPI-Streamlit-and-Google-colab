@@ -57,4 +57,4 @@ if st.button('Текшеруу'):
         else:
             st.error(f'Ката: {answer.status_code}')
     except requests.exceptions.RequestException:
-        st.error('Сиз API ге кошула албадыныз (')
+        st.error('Сиз API ге кошула албадыныз (')   
